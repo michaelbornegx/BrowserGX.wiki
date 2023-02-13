@@ -1,0 +1,1 @@
+**_&#169; 2023 BrowserGX. All rights reserved._**
